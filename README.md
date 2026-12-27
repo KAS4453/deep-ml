@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 1 problems · 0 labs · 5 math · 4 intuition
+**11** solved · 2 problems · 0 labs · 5 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-24 | [solution](problems/0083-dot-product-calculator) |
+| [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-27 | [solution](problems/0002-transpose-of-a-matrix) |
 
 ## Math
 
